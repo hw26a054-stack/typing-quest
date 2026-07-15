@@ -1,0 +1,6 @@
+{
+  "name": "タイピングクエスト",
+  "description": "タイピングの速さと正確さで敵を倒すファンタジーRPG風タイピング練習ゲーム",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
